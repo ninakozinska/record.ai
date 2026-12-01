@@ -16,7 +16,7 @@ export const EXPERIMENTS = [
   },
   {
     key: 'landing_headline',
-    description: 'The landing page promise: "work and family in one place" or "get it out of your head".',
+    description: 'The landing page promise: "work and family in one place" or "the AI notes app for busy working parents".',
     variants: [
       { key: 'two_in_one', weight: 50 },
       { key: 'mental_load', weight: 50 },

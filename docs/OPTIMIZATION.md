@@ -52,7 +52,7 @@ the page don't dilute it. Running now:
 | Test | Variants | Success | Where |
 |---|---|---|---|
 | `premium_pitch` | backups / family | `upgrade_click` (guardrail `note_created`) | Premium box in the account menu |
-| `landing_headline` | two_in_one ("Work and family, in one place") / mental_load ("Get it out of your head. AI sorts it.") | `landing_cta` (a click on Start free / Try it) | `/welcome.html` |
+| `landing_headline` | two_in_one ("Work and family, in one place") / mental_load ("The AI notes app for busy working parents.") | `landing_cta` (a click on Start free / Try it) | `/welcome.html` |
 
 Results (`/api/admin/overview`, the dashboard): per variant the people in it,
 how many reached the metric after being assigned, the rate, the change against

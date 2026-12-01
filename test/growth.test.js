@@ -271,6 +271,19 @@ test('the revenue loop shifts traffic to the likely winner and declares it once 
   }
 });
 
+test('a new release rewords a running test but keeps its traffic and winner', async () => {
+  const s = await start();
+  try {
+    s.insights.saveExperiment({ key: 'words_test', description: 'old words', metric: 'landing_cta', status: 'won', winner: 'b', variants: [{ key: 'a', weight: 10 }, { key: 'b', weight: 90 }] });
+    s.insights.seed([{ key: 'words_test', description: 'new words', metric: 'landing_cta', variants: [{ key: 'a', weight: 50 }, { key: 'b', weight: 50 }] }]);
+    const exp = s.insights.experiment('words_test');
+    assert.equal(exp.description, 'new words');
+    assert.deepEqual([exp.status, exp.winner, exp.variants.map((v) => v.weight)], ['won', 'b', [10, 90]]);
+  } finally {
+    s.close();
+  }
+});
+
 test('AI calls are recorded with their cost; statistics helpers', async () => {
   const calls = [];
   const client = { beta: { messages: { parse: async (p) => {

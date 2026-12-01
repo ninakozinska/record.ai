@@ -364,7 +364,7 @@ export default {
   "Sign-in was cancelled.": "Logowanie anulowane.",
   "Work and family, in one place.": "Praca i rodzina w jednym miejscu.",
   "Write it down the way it comes: a meeting, the dentist, milk, the school trip. SortMemo sorts it into priorities, groups and dates, on every device.": "Zapisz to tak, jak przychodzi: spotkanie, dentysta, mleko, wycieczka szkolna. SortMemo ułoży to w priorytety, grupy i daty na każdym urządzeniu.",
-  "Get it out of your head. AI sorts it.": "Wyrzuć to z głowy. AI to poukłada.",
+  "The AI notes app for busy working parents.": "Aplikacja do notatek z AI dla zapracowanych rodziców.",
   "All the things you carry around, for work and for the family, written down in seconds and sorted for you: what is urgent, what is when, what is shared.": "Wszystko, co nosisz w głowie, z pracy i z domu, zapisane w kilka sekund i poukładane: co pilne, kiedy, co wspólne.",
   "Start free": "Zacznij za darmo",
   "See how it works": "Zobacz, jak to działa",
