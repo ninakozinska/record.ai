@@ -365,7 +365,7 @@ export default {
   "Sign-in was cancelled.": "Sign-in was cancelled.",
   "Work and family, in one place.": "Work and family, in one place.",
   "Write it down the way it comes: a meeting, the dentist, milk, the school trip. SortMemo sorts it into priorities, groups and dates, on every device.": "Write it down the way it comes: a meeting, the dentist, milk, the school trip. SortMemo sorts it into priorities, groups and dates, on every device.",
-  "Get it out of your head. AI sorts it.": "Get it out of your head. AI sorts it.",
+  "The AI notes app for busy working parents.": "The AI notes app for busy working parents.",
   "All the things you carry around, for work and for the family, written down in seconds and sorted for you: what is urgent, what is when, what is shared.": "All the things you carry around, for work and for the family, written down in seconds and sorted for you: what is urgent, what is when, what is shared.",
   "Start free": "Start free",
   "See how it works": "See how it works",

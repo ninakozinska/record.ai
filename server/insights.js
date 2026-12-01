@@ -92,9 +92,17 @@ export class Insights {
     return clean;
   }
 
-  /** Adds the experiments a release ships with, without touching ones that already exist. */
+  /**
+   * Adds the experiments a release ships with. One that already exists keeps
+   * its traffic, status and winner; only its description follows the release,
+   * so a reworded version is described correctly on the dashboard.
+   */
   seed(list) {
-    for (const exp of list) if (!this.experiment(exp.key)) this.saveExperiment(exp);
+    for (const exp of list) {
+      const current = this.experiment(exp.key);
+      if (!current) this.saveExperiment(exp);
+      else if (exp.description && current.description !== exp.description) this.saveExperiment({ ...current, description: exp.description });
+    }
   }
 
   /**

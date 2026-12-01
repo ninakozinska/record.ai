@@ -137,7 +137,8 @@
     // A/B test: which promise brings more people to "Start free" (docs/OPTIMIZATION.md).
     const HEADLINES = {
       two_in_one: ['Work and family, in one place.', 'Write it down the way it comes: a meeting, the dentist, milk, the school trip. SortMemo sorts it into priorities, groups and dates, on every device.'],
-      mental_load: ['Get it out of your head. AI sorts it.', 'All the things you carry around, for work and for the family, written down in seconds and sorted for you: what is urgent, what is when, what is shared.'],
+      // The key stays mental_load so visitors already in the test keep their group.
+      mental_load: ['The AI notes app for busy working parents.', 'All the things you carry around, for work and for the family, written down in seconds and sorted for you: what is urgent, what is when, what is shared.'],
     };
     await loadVariants(['landing_headline']);
     const v = variant('landing_headline', 'two_in_one');
